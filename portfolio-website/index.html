@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wajiha Saherish | Business Analyst</title>
+<meta name="claude:search" content="A one-page personal portfolio for an entry-level Business Analyst. Visitors can open project detail panels, explore a step-by-step work process with examples, browse skills by tab, open certificates and repositories, switch between light and dark mode, and copy the contact email. It has a navy to aqua to plum to rose gradient banner, a monogram badge and elegant serif headings.">
+<meta name="description" content="Wajiha Saherish, entry-level Business Analyst in Chicago: requirements, BRDs, stakeholder analysis, Jira user stories, Agile and Kanban, UAT, Tableau, Excel and MySQL.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F6F5FA;--card:rgba(255,255,255,.86);--solid:#FFFFFF;--ink:#141826;--muted:#555B70;--line:#E2E3EC;--aqua:#17877B;--rose:#A9546A;--plum:#6E4C7A;--chip:#EEF0F6;--grad:linear-gradient(120deg,#14213D 0%,#2BB3A3 38%,#6E4C7A 70%,#C9798A 100%);--aur1:rgba(43,179,163,.16);--aur2:rgba(201,121,138,.16);--aur3:rgba(110,76,122,.12)}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0D111E;--card:rgba(24,29,46,.88);--solid:#171C2C;--ink:#ECEEF5;--muted:#A3A9BD;--line:#272D44;--aqua:#59D6C6;--rose:#E4A2AF;--plum:#B596C4;--chip:#1C2235;--grad:linear-gradient(120deg,#3D5A8A 0%,#59D6C6 38%,#9A6FA3 70%,#E4A2AF 100%);--aur1:rgba(89,214,198,.07);--aur2:rgba(228,162,175,.07);--aur3:rgba(154,111,163,.08)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;background:radial-gradient(900px 600px at 8% 18%,var(--aur1),transparent 70%),radial-gradient(800px 600px at 95% 40%,var(--aur2),transparent 70%),radial-gradient(900px 700px at 40% 95%,var(--aur3),transparent 70%),var(--bg);background-attachment:fixed}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.1;margin:0}
+h2{font-size:clamp(34px,4.2vw,46px)}
+a{color:var(--aqua)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:76px 0}
+.lead{color:var(--muted);max-width:660px;margin:12px 0 0}
+.rule{height:3px;width:70px;background:var(--grad);border-radius:3px;margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--solid);color:var(--ink);font:500 15px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--aqua)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(6px)}
+.lift{transition:transform .25s,box-shadow .25s,border-color .25s;cursor:pointer}
+.lift:hover,.lift:focus-visible{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,24,38,.13);border-color:transparent;background:linear-gradient(var(--solid),var(--solid)) padding-box,var(--grad) border-box}
+.hint{font-size:13px;color:var(--aqua);font-weight:500;opacity:.75;transition:opacity .2s}
+.lift:hover .hint,.lift:focus-visible .hint{opacity:1}
+:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:600 21px "Cormorant Garamond",serif;margin-right:auto}
+.brand img{width:40px;height:40px}
+.links{display:flex;gap:2px}
+.links a{color:var(--muted);text-decoration:none;font-size:14px;padding:8px 10px;border-radius:8px;white-space:nowrap}
+.links a.on,.links a:hover{color:var(--ink);background:var(--chip)}
+.ib{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--solid);color:var(--ink);cursor:pointer;font-size:18px;flex:none}
+#menu{display:none}
+@media(max-width:900px){#menu{display:block}.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--solid);border-bottom:1px solid var(--line);padding:10px 20px}.links.open{display:flex}.links a{padding:12px}}
+</style>
+<nav aria-label="Main">
+ <div class="wrap">
+  <a class="brand" href="#top"><img src="assets/ws-logo.png" alt="">Wajiha Saherish</a>
+  <div class="links" id="links">
+   <a href="#about">About</a><a href="#projects">Projects</a><a href="#process">How I work</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </div>
+  <button class="ib" id="theme" aria-label="Switch to dark mode">☾</button>
+  <button class="ib" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+ </div>
+</nav>
+
+<style>
+.hero{background:var(--grad);color:#fff;padding:80px 0 110px;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero::before{width:560px;height:560px;right:-120px;bottom:-260px}
+.hero::after{width:260px;height:260px;left:-80px;top:-90px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:center;position:relative;z-index:1}
+.otw{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px}
+.otw i{width:8px;height:8px;border-radius:50%;background:#7CF2DF;box-shadow:0 0 0 0 rgba(124,242,223,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(124,242,223,0)}100%{box-shadow:0 0 0 0 rgba(124,242,223,0)}}
+.hero h1{font-size:clamp(46px,6.8vw,80px);margin-top:18px}
+.role{font-size:clamp(18px,2.2vw,22px);margin:10px 0 0;opacity:.95}
+.pitch{font-size:18px;max-width:580px;margin:16px 0 0;opacity:.93}
+.meta{font-size:14px;margin:14px 0 0;opacity:.85}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hero .btn{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.hero .btn.solid{background:#fff;color:#14213D;border:0}
+.badge{justify-self:center;width:min(310px,70vw);aspect-ratio:1;border-radius:50%;box-shadow:0 26px 60px rgba(10,15,35,.38);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.badge{width:170px;order:-1;justify-self:start}}
+</style>
+<header class="hero" id="top">
+ <div class="wrap">
+  <div>
+   <span class="otw"><i></i>Open to work · Chicago or remote</span>
+   <h1>Wajiha Saherish</h1>
+   <p class="role">Entry-level Business Analyst · Data &amp; AI</p>
+   <p class="pitch">I turn stakeholder needs into clear business requirements, Jira user stories, tested Tableau and Excel reporting, and data-backed recommendations.</p>
+   <p class="meta">M.S. in Information Technology · Agile, Scrum and Kanban · Business Analyst, Business Systems Analyst and IT Business Analyst roles</p>
+   <div class="cta">
+    <a class="btn solid" href="#projects">View my projects</a>
+    <a class="btn" href="assets/Wajiha_Saherish_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+    <a class="btn" href="https://www.linkedin.com/in/wajiha-saherish-59bb02202/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/saherishwajiha" target="_blank" rel="noopener">GitHub</a>
+   </div>
+  </div>
+  <img class="badge" src="assets/ws-logo.png" alt="WS monogram">
+ </div>
+</header>
+
+<style>
+.quick{margin-top:-52px;position:relative;z-index:2}
+.quick .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.qt{display:flex;align-items:center;gap:16px;padding:20px 22px;text-decoration:none;color:var(--ink)}
+.qt b{font:600 44px/1 "Cormorant Garamond",serif;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;flex:none}
+.qt strong{display:block;font-size:16px}
+.qt span{font-size:13.5px;color:var(--muted)}
+.qt .arr{margin-left:auto;color:var(--aqua);font-size:20px;transition:transform .2s}
+.qt:hover .arr{transform:translateX(4px)}
+@media(max-width:760px){.quick .wrap{grid-template-columns:1fr}}
+</style>
+<div class="quick" aria-label="Quick links">
+ <div class="wrap">
+  <a class="qt panel lift" href="#projects"><b>5</b><div><strong>Projects</strong><span>Requirements, Jira, UAT, Tableau, Excel</span></div><span class="arr">→</span></a>
+  <a class="qt panel lift" href="#certs"><b>3</b><div><strong>IBM certificates</strong><span>Professional Certificate in progress</span></div><span class="arr">→</span></a>
+  <a class="qt panel lift" href="#education"><b>M.S.</b><div><strong>Information Technology</strong><span>Elmhurst University, 2026</span></div><span class="arr">→</span></a>
+ </div>
+</div>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:start}
+.about p{margin:0 0 14px}
+.facts{display:grid;gap:12px}
+.fact{padding:16px 18px}
+.fact strong{display:block;font-size:15px}
+.fact span{color:var(--muted);font-size:14px}
+@media(max-width:760px){.about{grid-template-columns:1fr;gap:24px}}
+</style>
+<section id="about">
+ <div class="wrap about reveal">
+  <div>
+   <h2>About me</h2><div class="rule"></div>
+   <p class="lead" style="margin-bottom:18px">Entry-level Business Analyst with an M.S. in Information Technology and hands-on project work across the full BA cycle.</p>
+   <p>I work with stakeholders to gather business requirements, write BRDs, and turn needs into user stories with testable acceptance criteria that I track on a Jira Kanban board in an Agile way of working.</p>
+   <p>Then I analyze the data with MySQL, Tableau and Excel, build KPI reporting, test it through UAT, and close with findings and recommendations that stakeholders can act on.</p>
+   <p>I also use generative AI (ChatGPT and Claude) with careful prompting to speed up analysis, documentation and building, and I review everything it produces.</p>
+  </div>
+  <div class="facts">
+   <div class="fact panel"><strong>What I do</strong><span>Business requirements, BRDs, stakeholder analysis, user stories, process mapping, KPI reporting, UAT</span></div>
+   <div class="fact panel"><strong>Tools</strong><span>Jira, Tableau, Excel (VLOOKUP, XLOOKUP, pivot tables), MySQL, Python (basic), GitHub</span></div>
+   <div class="fact panel"><strong>Ways of working</strong><span>Agile, Scrum and Kanban</span></div>
+   <div class="fact panel"><strong>AI</strong><span>Prompting and AI-assisted analysis with ChatGPT and Claude</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0}
+.filters button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--solid);color:var(--muted);font:500 14px Inter,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--grad);color:#fff;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.card{overflow:hidden;display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit;padding:0}
+.thumb{aspect-ratio:16/9;background:var(--grad);display:flex;align-items:center;justify-content:center;color:#fff;font:600 28px "Cormorant Garamond",serif;overflow:hidden;width:100%;text-align:center}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.cb{padding:18px 22px 20px;display:flex;flex-direction:column;gap:8px;flex:1;width:100%}
+.cb h3{font-size:26px}
+.kind{font-size:13px;color:var(--rose);font-weight:500}
+.cb p{margin:0;color:var(--muted);font-size:14.5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--chip);color:var(--ink)}
+</style>
+<section id="projects">
+ <div class="wrap">
+  <div class="reveal">
+   <h2>Projects</h2><div class="rule"></div>
+   <p class="lead">Each project starts with a stakeholder question and ends with something they can use. Filter by skill, then click a card for the full story.</p>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+.step{padding:20px;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:8px}
+.step .n{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--grad);color:#fff;font-weight:600}
+.step h3{font-size:23px}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.step .hint{margin-top:auto}
+@media(max-width:960px){.steps{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr))}}
+</style>
+<section id="process">
+ <div class="wrap">
+  <div class="reveal"><h2>How I work</h2><div class="rule"></div>
+  <p class="lead">The process I follow on every project. Click a step to see a real example from my work.</p></div>
+  <div class="steps reveal" id="steps"></div>
+ </div>
+</section>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 18px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--solid);color:var(--muted);font:500 15px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--grad);color:#fff;border-color:transparent}
+.skl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.sk{padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.sk .dot{width:10px;height:10px;border-radius:50%;background:var(--grad);margin-top:7px;flex:none}
+.sk strong{display:block;font-size:15.5px}
+.sk span{color:var(--muted);font-size:14px}
+</style>
+<section id="skills">
+ <div class="wrap">
+  <div class="reveal"><h2>Skills</h2><div class="rule"></div>
+  <p class="lead">Every skill comes with where I've used it.</p></div>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Skill groups"></div>
+  <div class="skl" id="skl" role="tabpanel" aria-live="polite"></div>
+ </div>
+</section>
+
+<style>
+.practice{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;margin-top:30px}
+.pr{padding:22px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:8px}
+.pr h3{font-size:24px}
+.pr p{color:var(--muted);font-size:14.5px;margin:0}
+.pr .hint{margin-top:auto}
+</style>
+<section id="practice">
+ <div class="wrap">
+  <div class="reveal"><h2>Coursework and practice</h2><div class="rule"></div>
+  <p class="lead">Smaller pieces of work that show how I practice. Click a card to open it on GitHub.</p></div>
+  <div class="practice reveal">
+   <a class="pr panel lift" href="https://github.com/saherishwajiha/business-analysis-case-studies" target="_blank" rel="noopener" title="Open on GitHub"><span class="kind">IBM coursework</span><h3>Business analysis case studies</h3><p>Evaluated digital transformation plans for four companies (retail, healthcare, finance, manufacturing): challenges, business objectives, measurable success criteria and technologies. Prioritized 12 hospital initiatives on an impact/feasibility matrix.</p><span class="hint">Open on GitHub ↗</span></a>
+   <a class="pr panel lift" href="https://github.com/saherishwajiha/sql-practice" target="_blank" rel="noopener" title="Open on GitHub"><span class="kind">MySQL</span><h3>SQL practice</h3><p>MySQL queries covering SELECT, filtering, sorting, inner, outer and self joins, UNION, aggregate functions, GROUP BY and HAVING.</p><span class="hint">Open on GitHub ↗</span></a>
+  </div>
+ </div>
+</section>
+
+<style>
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px;margin-top:30px}
+.cert{padding:20px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+.cert small{color:var(--rose);font-weight:500}
+.cert strong{font-size:16px}
+.cert span{color:var(--muted);font-size:14px}
+.cert .hint{margin-top:auto}
+</style>
+<section id="certs">
+ <div class="wrap">
+  <div class="reveal"><h2>Certifications</h2><div class="rule"></div>
+  <p class="lead">Part of the IBM Business Analyst Professional Certificate. Click a certificate to view it on Coursera.</p></div>
+  <div class="certs reveal">
+   <a class="cert panel lift" href="https://coursera.org/share/c89c7ab7e85a3ec8df66629d04c04593" target="_blank" rel="noopener"><small>IBM · Coursera · 2026</small><strong>Introduction to Business Analysis</strong><span>Stakeholders, requirements, BA roles</span><span class="hint">View certificate ↗</span></a>
+   <a class="cert panel lift" href="https://coursera.org/share/2e43040ee67cbc0f3a43533b555bcf9e" target="_blank" rel="noopener"><small>IBM · Coursera · 2026</small><strong>Excel for Data Analysis: Essential Skills &amp; Techniques</strong><span>Excel analysis and functions</span><span class="hint">View certificate ↗</span></a>
+   <a class="cert panel lift" href="https://coursera.org/share/6e5cfc1ed5052f0dc572201dbc4c63ff" target="_blank" rel="noopener"><small>IBM · Coursera · 2026</small><strong>Data Visualization and Dashboards with Excel and Cognos</strong><span>Dashboards and reporting</span><span class="hint">View certificate ↗</span></a>
+   <div class="cert panel"><small>IBM · Coursera</small><strong>IBM Business Analyst Professional Certificate</strong><span>In progress, expected 2027</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;margin-top:30px}
+.ed{padding:22px}
+.ed small{color:var(--rose);font-weight:500}
+.ed h3{font-size:26px;margin:4px 0}
+.ed span{color:var(--muted);font-size:14.5px}
+</style>
+<section id="education">
+ <div class="wrap">
+  <div class="reveal"><h2>Education</h2><div class="rule"></div></div>
+  <div class="edu reveal">
+   <div class="ed panel"><small>2024 – 2026</small><h3>Master of Science, Information Technology</h3><span>Elmhurst University · Elmhurst, IL</span></div>
+   <div class="ed panel"><small>2019 – 2023</small><h3>Bachelor of Engineering</h3><span>Osmania University · Hyderabad, India</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.contact{background:var(--grad);color:#fff;text-align:center}
+.contact p{max-width:560px;margin:12px auto 0;opacity:.92}
+.mail{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin-top:26px}
+.mail code{font:500 17px Inter,sans-serif;background:rgba(255,255,255,.14);padding:10px 16px;border-radius:999px}
+.contact .btn{background:#fff;color:#14213D;border:0}
+.contact .row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
+.contact .row .btn{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+#copied{min-height:22px;margin-top:10px;font-size:14px}
+footer{padding:26px 0;text-align:center;color:var(--muted);font-size:13.5px}
+.top{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--grad);color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:15}
+.top.show{opacity:1;pointer-events:auto}
+</style>
+<section class="contact" id="contact">
+ <div class="wrap reveal">
+  <h2>Let's work together</h2>
+  <p>I'm looking for my first Business Analyst role and would love to hear about your team and your stakeholders' challenges.</p>
+  <div class="mail"><code>wajihasaherish1829@gmail.com</code><button class="btn" id="copy">Copy email</button></div>
+  <div id="copied" aria-live="polite"></div>
+  <div class="row">
+   <a class="btn" href="mailto:wajihasaherish1829@gmail.com">Send an email</a>
+   <a class="btn" href="https://www.linkedin.com/in/wajiha-saherish-59bb02202/" target="_blank" rel="noopener">LinkedIn</a>
+   <a class="btn" href="assets/Wajiha_Saherish_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+  </div>
+ </div>
+</section>
+<footer>© 2026 Wajiha Saherish · Designed from my own requirements and built with Claude (AI)</footer>
+<button class="top" id="top-btn" aria-label="Back to top">↑</button>
+
+<style>
+dialog{width:min(860px,94vw);max-height:90vh;border:0;border-radius:22px;padding:0;background:var(--solid);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(10,14,30,.55);backdrop-filter:blur(4px)}
+dialog[open]{animation:pop .25s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.dh{background:var(--grad);color:#fff;padding:26px 28px;position:relative}
+.dh small{font-weight:500;opacity:.9}
+.dh h3{font-size:clamp(28px,4vw,36px);margin-top:4px}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.15);color:#fff;font-size:20px;cursor:pointer}
+.db{padding:24px 28px 28px;display:grid;gap:18px}
+.db img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.db h4{margin:0 0 4px;font-size:13px;color:var(--aqua);font-weight:600}
+.db p,.db li{margin:0;color:var(--muted);font-size:15px}
+.db ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.ex{background:var(--chip);border-radius:14px;padding:16px 18px;border-left:0}
+.ex q{display:block;font-style:italic;color:var(--ink);font-size:15px}
+.dl{display:flex;flex-wrap:wrap;gap:10px}
+</style>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><small id="dk"></small><h3 id="dt"></h3><button class="x" id="dx" aria-label="Close">×</button></div><div class="db" id="db"></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const P=[
+{t:"Sales Performance Analysis",k:"Business requirements to Tableau dashboard",img:"assets/sales.jpg",cat:["ba","jira","tableau"],
+s:"Turned 5 business requirements into Jira user stories, built a Tableau KPI dashboard and ran 15 UAT test cases.",
+tags:["Business requirements","Jira","Kanban","UAT","Tableau","KPIs"],
+p:"Sales managers and executives needed one dashboard to compare this year's sales, profit and quantity with last year's.",
+d:["Wrote 5 business requirements and 3 measurable success measures from the stakeholder's point of view","Turned them into Agile user stories with testable acceptance criteria in Jira, under one epic on a Kanban board","Built the Tableau dashboard independently: KPI cards with year-over-year % change, monthly trends, subcategory comparison, weekly trends against the average, and filters","Wrote and ran 15 UAT test cases, found 5 defects (including KPI totals that ignored filters), fixed them and retested"],
+r:"15 of 15 UAT tests passed. Findings: profit grew 14.24% while sales grew 20.36%, and 4 subcategories lost money, led by Tables (about $8K). Recommended a discount and pricing review.",
+x:["assets/jira.jpg","My Jira Kanban board: all 5 user stories moved to Done after passing UAT"],
+l:[["Live dashboard","https://public.tableau.com/views/SalesDashboard_17984546517020/Salesdashboard"],["GitHub","https://github.com/saherishwajiha/sales-performance-analysis"]]},
+{t:"Hospital EMR Rollout",k:"Business analysis case project",img:"assets/emr.jpg",cat:["ba","excel"],
+s:"Wrote a full BRD, stakeholder analysis, As-Is/To-Be process maps and a prioritized requirements set for a hospital's move to an EMR.",
+tags:["BRD","Stakeholder analysis","Process mapping","MoSCoW","KPIs","Excel"],
+p:"A hospital on paper charts faced long admission waits, duplicate or missing records and medication-order errors.",
+d:["Wrote a business requirements document (BRD): scope, 5 measurable business objectives, 13 functional and 8 non-functional requirements, including HIPAA compliance","Analyzed 10 stakeholder groups by interest and influence, and wrote stakeholder interview questions","Mapped As-Is and To-Be processes in swimlane diagrams and ran a gap analysis of 10 process areas","Prioritized requirements in an Excel weighted-scoring matrix (impact, cost, feasibility) with MoSCoW priorities"],
+r:"Top priorities: electronic registration, allergy and drug-interaction alerts, electronic medication orders and a real-time bed dashboard, plus a 6-KPI dashboard, change management plan and risk plan.",
+x:["assets/emr.jpg","To-Be process map: the EMR, bed dashboard and electronic orders remove the bottlenecks"],
+l:[["GitHub","https://github.com/saherishwajiha/hospital-emr-business-analysis"]]},
+{t:"TikTok Shop Profitability",k:"Real seller data analysis",img:"assets/tiktok.jpg",cat:["python","tableau","ai"],
+s:"Reconciled real seller data to the cent and showed where each sales dollar goes.",
+tags:["Data reconciliation","Python (AI-assisted)","Tableau","Reporting"],
+p:"Where does each sales dollar go for a small TikTok Shop seller?",
+d:["Analyzed 4,304 order lines and 2,093 settlement records from a real seller","Reconciled payouts to statement totals and bank payments to the cent ($11,481.91)","Built a Tableau dashboard and Python charts, with AI-assisted coding that I directed and checked"],
+r:"Shipping took 31% of $21.6K net sales and platform fees 16%, leaving about 53¢ per dollar before product cost. Recommended bundles, a creator commission review and packaging changes.",
+x:null,
+l:[["GitHub","https://github.com/saherishwajiha/tiktok-shop-profitability"]]},
+{t:"Car Sales Dashboard",k:"Interactive Excel dashboard",img:"",cat:["excel"],
+s:"A one-page Excel dashboard comparing 155 car models across 30 brands, with connected slicers.",
+tags:["Excel","Pivot tables","Slicers","KPI reporting"],
+p:"Compare 155 car models across 30 brands on price, resale value, value retention, performance and unit sales.",
+d:["Built a pivot table and pivot chart comparing average price with 1-year resale value by brand","Added combo, sunburst and doughnut charts at model level","Connected 4 slicers so every chart and KPI card updates instantly","Wrote dynamic formulas (SUBTOTAL, SUMPRODUCT, INDEX) so the KPIs count only the filtered models"],
+r:"A clean one-page dashboard where a user can explore the data and find answers in seconds.",
+x:null,
+l:[["GitHub","https://github.com/saherishwajiha/car-sales-dashboard"]]},
+{t:"BA Career Roadmap",k:"AI-built public website",img:"",cat:["ai","ba"],
+s:"Defined the requirements for a free BA learning roadmap and built it with Claude through structured prompting.",
+tags:["Requirements","Prompting","Claude","GitHub Pages"],
+p:"Beginners need a free, honest path from zero to an entry-level Business Analyst role.",
+d:["Defined the requirements: progress tracking, a free-only course filter, and cost and time estimates","Turned them into a structured prompt for Claude and refined the scope over several rounds","Reviewed every course link, price and hour before publishing"],
+r:"A live roadmap on GitHub Pages, plus a free companion Notion dashboard.",
+x:null,
+l:[["Live site","https://saherishwajiha.github.io/ba-roadmap/"],["GitHub","https://github.com/saherishwajiha/ba-roadmap"]]}];
+const F=[["all","All"],["ba","Business analysis"],["jira","Jira and Agile"],["tableau","Tableau"],["excel","Excel"],["python","Python"],["ai","AI and prompting"]];
+const W=[
+{t:"Understand",s:"Problem, stakeholders and success measures",what:"I start by defining the business problem, who the stakeholders are and how we'll know the solution worked.",
+ex:[["Sales Performance Analysis","Business problem: sales managers need to compare this year's results with last year's.","Success measure I wrote: the sales manager can identify the top 5 and bottom 5 subcategories by sales and profit within 1 minute."],["Hospital EMR Rollout","I analyzed 10 stakeholder groups by interest and influence, and wrote interview questions to gather their needs.",""]]},
+{t:"Requirements",s:"Business requirements and BRDs",what:"I write clear business requirements, each with a reason, and prioritize them.",
+ex:[["Sales Performance Analysis","My KPI Overview requirement:","The dashboard must display total sales, total profit and total quantity sold for the current and previous years so that stakeholders can evaluate year-over-year business performance."],["Hospital EMR Rollout","My BRD had 5 business objectives, 13 functional and 8 non-functional requirements, prioritized with weighted scoring and MoSCoW.",""]]},
+{t:"User stories",s:"Jira, Agile and Kanban",what:"I turn requirements into user stories with testable acceptance criteria and track them on a Jira Kanban board.",
+ex:[["Sales Performance Analysis","User story SALES-2 (epic SALES-1):","As a sales manager, I want to see total sales, profit and quantity for the current and previous years, so that I can tell whether the business is improving or declining."]],img:["assets/jira.jpg","My Jira Kanban board with all 5 stories in Done"]},
+{t:"Build and test",s:"Tableau, Excel, MySQL and UAT",what:"I build the reporting, then test it against the acceptance criteria through UAT before calling it done.",
+ex:[["Sales Performance Analysis","UAT-15 failed on the first run:","The KPI totals ignored the category, subcategory and region filters (Total Sales stayed at $733K instead of $215K for Furniture). I fixed it by adding the filters to context, retested, and it passed. Final result: 15 of 15 tests passed, 5 defects fixed."]]},
+{t:"Recommend",s:"Findings stakeholders can act on",what:"I finish with findings backed by numbers and one clear action each.",
+ex:[["Sales Performance Analysis","Finding:","In 2023, sales grew 20.36% but profit grew only 14.24%. Recommendation: review the discounts given in 2023 to see if they are cutting into profit."],["TikTok Shop Profitability","Finding:","Shipping took 31% of net sales. Recommendation: test bundles to raise order size and spread shipping cost."]]}];
+const S=[
+["Business analysis",[["Business requirements","5 requirements for the Sales dashboard; 13 functional and 8 non-functional for the EMR rollout"],["BRDs","Full business requirements document for the hospital EMR project"],["Stakeholder analysis","10 stakeholder groups mapped by interest and influence"],["Process mapping","As-Is and To-Be swimlane diagrams for the EMR rollout"],["Gap analysis","10 process areas, current state to future state"],["Prioritization","Weighted scoring (impact, cost, feasibility) with MoSCoW"],["KPIs and reporting","KPI cards with year-over-year change in Tableau; 6-KPI dashboard for the EMR project"],["UAT","15 test cases written and run, 5 defects logged, fixed and retested"]]],
+["Jira and Agile",[["Jira","Epic SALES-1 with 5 user stories, moved from To Do to Done"],["User stories and acceptance criteria","5 stories with 3 testable criteria each"],["Kanban","Tracked the Sales dashboard build on a Jira Kanban board"],["Agile and Scrum","Trained in sprints, backlogs, stand-ups, reviews and retrospectives"]]],
+["Data and BI",[["Tableau","Calculated fields, LOD expressions, parameters and dashboard actions in my Sales dashboard"],["Excel","Pivot tables, slicers, SUBTOTAL, SUMPRODUCT and INDEX in my Car Sales dashboard"],["VLOOKUP and XLOOKUP","Lookups, INDEX-MATCH and conditional functions from my Excel training"],["MySQL","Joins, aggregates, GROUP BY and HAVING in my SQL practice repo"],["Data reconciliation","Matched TikTok Shop payouts to bank payments to the cent"],["Python (basic)","AI-assisted pandas and matplotlib in my TikTok analysis"]]],
+["AI and prompting",[["Prompting","Structured prompts to build my BA roadmap site and this portfolio"],["ChatGPT and Claude","AI-assisted analysis, coding and documentation, always reviewed"],["GitHub and GitHub Pages","7 public repos and 2 live sites"]]]];
+let cur="all";
+const card=(p,i)=>`<button class="card panel lift" data-i="${i}" aria-label="Open details for ${p.t}">
+<div class="thumb">${p.img?`<img src="${p.img}" alt="" loading="lazy">`:p.t}</div>
+<div class="cb"><span class="kind">${p.k}</span><h3>${p.t}</h3><p>${p.s}</p>
+<div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join("")}</div><span class="hint">Click for details →</span></div></button>`;
+const draw=()=>{$("grid").innerHTML=P.map((p,i)=>cur=="all"||p.cat.includes(cur)?card(p,i):"").join("")};
+$("filters").innerHTML=F.map(([v,n])=>`<button data-v="${v}" aria-pressed="${v=="all"}">${n}</button>`).join("");
+$("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.v;$("filters").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x==b));draw()});
+draw();
+const dlg=$("dlg");
+const open=(k,t,html)=>{$("dk").textContent=k;$("dt").textContent=t;$("db").innerHTML=html;dlg.showModal();$("db").scrollTop=0};
+$("grid").addEventListener("click",e=>{const b=e.target.closest(".card");if(!b)return;const p=P[b.dataset.i];
+open(p.k,p.t,`${p.img?`<img src="${p.img}" alt="${p.t} screenshot">`:""}
+<div><h4>The problem</h4><p>${p.p}</p></div>
+<div><h4>What I did</h4><ul>${p.d.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+<div><h4>Result</h4><p>${p.r}</p></div>
+${p.x?`<div><h4>Inside the project</h4><img src="${p.x[0]}" alt="${p.x[1]}"><p style="margin-top:6px;font-size:13.5px">${p.x[1]}</p></div>`:""}
+<div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join("")}</div>
+<div class="dl">${p.l.map(([a,h])=>`<a class="btn" href="${h}" target="_blank" rel="noopener">${a} ↗</a>`).join("")}</div>`)});
+$("steps").innerHTML=W.map((w,i)=>`<button class="step panel lift" data-i="${i}"><span class="n">${i+1}</span><h3>${w.t}</h3><p>${w.s}</p><span class="hint">See an example →</span></button>`).join("");
+$("steps").addEventListener("click",e=>{const b=e.target.closest(".step");if(!b)return;const w=W[b.dataset.i];
+open(`Step ${+b.dataset.i+1} of 5`,w.t,`<p style="font-size:16px;color:var(--ink)">${w.what}</p>
+${w.ex.map(([pj,l,q])=>`<div class="ex"><h4>${pj}</h4><p>${l}</p>${q?`<q>${q}</q>`:""}</div>`).join("")}
+${w.img?`<div><img src="${w.img[0]}" alt="${w.img[1]}"><p style="margin-top:6px;font-size:13.5px">${w.img[1]}</p></div>`:""}`)});
+$("dx").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target==dlg)dlg.close()});
+let tab=0;
+const drawS=()=>{$("tabs").innerHTML=S.map(([n],i)=>`<button role="tab" aria-selected="${i==tab}" data-i="${i}">${n}</button>`).join("");
+$("skl").innerHTML=S[tab][1].map(([n,u])=>`<div class="sk panel"><span class="dot"></span><div><strong>${n}</strong><span>${u}</span></div></div>`).join("")};
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tab=+b.dataset.i;drawS();$("tabs").querySelectorAll("button")[tab].focus()});
+drawS();
+const root=document.documentElement,tb=$("theme");
+const setT=t=>{root.dataset.theme=t;tb.textContent=t=="dark"?"☀":"☾";tb.setAttribute("aria-label",t=="dark"?"Switch to light mode":"Switch to dark mode");try{localStorage.setItem("ws-theme",t)}catch(e){}};
+let saved=null;try{saved=localStorage.getItem("ws-theme")}catch(e){}
+setT(saved||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+tb.addEventListener("click",()=>setT(root.dataset.theme=="dark"?"light":"dark"));
+const mb=$("menu"),ln=$("links");
+mb.addEventListener("click",()=>{const o=ln.classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.textContent=o?"×":"☰"});
+ln.addEventListener("click",e=>{if(e.target.tagName=="A"){ln.classList.remove("open");mb.setAttribute("aria-expanded",false);mb.textContent="☰"}});
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText("wajihasaherish1829@gmail.com");$("copied").textContent="Email copied"}catch(e){$("copied").textContent="Copy failed. Please select the address above."}});
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+const secs=[...document.querySelectorAll("section[id]")],navs=[...document.querySelectorAll(".links a")];
+addEventListener("scroll",()=>{$("top-btn").classList.toggle("show",scrollY>700);let id="";secs.forEach(s=>{if(s.getBoundingClientRect().top<120)id=s.id});navs.forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+id))},{passive:true});
+$("top-btn").addEventListener("click",()=>scrollTo({top:0,behavior:reduce?"auto":"smooth"}));
+}
+</script>
+</body>
+</html>
