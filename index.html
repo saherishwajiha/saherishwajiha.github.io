@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wajiha Saherish | Business Analyst</title>
 <meta name="claude:search" content="A one-page personal portfolio for an entry-level Business Analyst. Visitors can open project detail panels, explore a step-by-step work process with examples, browse skills by tab, open certificates and repositories, switch between light and dark mode, and copy the contact email. It has a navy to aqua to plum to rose gradient banner, a monogram badge and elegant serif headings.">
-<meta name="description" content="Wajiha Saherish, entry-level Business Analyst: requirements, BRDs, stakeholder analysis, Jira user stories, Agile and Kanban, UAT, Tableau, Excel and MySQL.">
+<meta name="description" content="Wajiha Saherish, entry-level Business Analyst: requirements, BRDs, RTMs, BPMN, stakeholder analysis, Jira user stories, Agile and Kanban, UAT, Tableau, Excel and MySQL.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -114,8 +114,8 @@ nav .wrap{display:flex;align-items:center;gap:12px;height:64px}
 </style>
 <div class="quick" aria-label="Quick links">
  <div class="wrap">
-  <a class="qt panel lift" href="#projects"><b>5</b><div><strong>Projects</strong><span>Requirements, Jira, UAT, Tableau, Excel</span></div><span class="arr">→</span></a>
-  <a class="qt panel lift" href="#certs"><b>3</b><div><strong>IBM certificates</strong><span>Professional Certificate in progress</span></div><span class="arr">→</span></a>
+  <a class="qt panel lift" href="#projects"><b>6</b><div><strong>Projects</strong><span>Requirements, RTM, BPMN, Jira, UAT, Tableau</span></div><span class="arr">→</span></a>
+  <a class="qt panel lift" href="#certs"><b>4</b><div><strong>IBM certificates</strong><span>Professional Certificate in progress</span></div><span class="arr">→</span></a>
   <a class="qt panel lift" href="#education"><b>M.S.</b><div><strong>Information Technology</strong><span>Elmhurst University, 2026</span></div><span class="arr">→</span></a>
  </div>
 </div>
@@ -134,13 +134,13 @@ nav .wrap{display:flex;align-items:center;gap:12px;height:64px}
   <div>
    <h2>About me</h2><div class="rule"></div>
    <p class="lead" style="margin-bottom:18px">Entry-level Business Analyst with an M.S. in Information Technology and hands-on project work across the full BA cycle.</p>
-   <p>I work with stakeholders to gather business requirements, write BRDs, and turn needs into user stories with testable acceptance criteria that I track on a Jira Kanban board in an Agile way of working.</p>
+   <p>I work with stakeholders to gather business requirements through interviews, workshops and surveys, write BRDs, trace requirements in an RTM, map processes in BPMN, and turn needs into user stories with testable acceptance criteria that I track on a Jira Kanban board in an Agile way of working.</p>
    <p>Then I analyze the data with MySQL, Tableau and Excel, build KPI reporting, test it through UAT, and close with findings and recommendations that stakeholders can act on.</p>
    <p>I also use generative AI (ChatGPT and Claude) with careful prompting to speed up analysis, documentation and building, and I review everything it produces.</p>
   </div>
   <div class="facts">
-   <div class="fact panel"><strong>What I do</strong><span>Business requirements, BRDs, stakeholder analysis, user stories, process mapping, KPI reporting, UAT</span></div>
-   <div class="fact panel"><strong>Tools</strong><span>Jira, Tableau, Excel (VLOOKUP, XLOOKUP, pivot tables), MySQL, Python (basic), GitHub</span></div>
+   <div class="fact panel"><strong>What I do</strong><span>Business requirements, BRDs, RTMs, stakeholder analysis, user stories, BPMN process mapping, use cases, KPI reporting, UAT</span></div>
+   <div class="fact panel"><strong>Tools</strong><span>Jira, Tableau, Excel (VLOOKUP, XLOOKUP, pivot tables), MySQL, Lucidchart, Python (basic), GitHub</span></div>
    <div class="fact panel"><strong>Ways of working</strong><span>Agile, Scrum and Kanban</span></div>
    <div class="fact panel"><strong>AI</strong><span>Prompting and AI-assisted analysis with ChatGPT and Claude</span></div>
   </div>
@@ -243,6 +243,7 @@ nav .wrap{display:flex;align-items:center;gap:12px;height:64px}
    <a class="cert panel lift" href="https://coursera.org/share/c89c7ab7e85a3ec8df66629d04c04593" target="_blank" rel="noopener"><small>IBM · Coursera · 2026</small><strong>Introduction to Business Analysis</strong><span>Stakeholders, requirements, BA roles</span><span class="hint">View certificate ↗</span></a>
    <a class="cert panel lift" href="https://coursera.org/share/2e43040ee67cbc0f3a43533b555bcf9e" target="_blank" rel="noopener"><small>IBM · Coursera · 2026</small><strong>Excel for Data Analysis: Essential Skills &amp; Techniques</strong><span>Excel analysis and functions</span><span class="hint">View certificate ↗</span></a>
    <a class="cert panel lift" href="https://coursera.org/share/6e5cfc1ed5052f0dc572201dbc4c63ff" target="_blank" rel="noopener"><small>IBM · Coursera · 2026</small><strong>Data Visualization and Dashboards with Excel and Cognos</strong><span>Dashboards and reporting</span><span class="hint">View certificate ↗</span></a>
+   <a class="cert panel lift" href="https://coursera.org/share/2c223237b11a434cb31047f8d63b52df" target="_blank" rel="noopener"><small>IBM · Coursera · 2026</small><strong>Business Analysis: Process Modeling &amp; Requirements Gathering</strong><span>BPMN, RTM, use cases, ERD, elicitation</span><span class="hint">View certificate ↗</span></a>
    <div class="cert panel"><small>IBM · Coursera</small><strong>IBM Business Analyst Professional Certificate</strong><span>In progress, expected 2027</span></div>
   </div>
  </div>
@@ -318,6 +319,14 @@ dialog[open]{animation:pop .25s ease-out}
 {
 const $=i=>document.getElementById(i);
 const P=[
+{t:"eBike Rental Startup",k:"Business analysis and system modeling",img:"assets/ebike.jpg",cat:["ba"],
+s:"Took a fictional eBike rental startup from stakeholders to a recommended system: RTM, BPMN, ERD, use cases and wireframes.",
+tags:["Stakeholder analysis","MoSCoW","RTM","BPMN","ERD","Use cases","Wireframes"],
+p:"Mobi-e-rides, a fictional startup, plans to rent eBikes to tourists and riders. Before building its rental system, it needs to know who is involved, what they need, what to build first and how renting should work.",
+d:["Analyzed 7 stakeholder groups and the 4 places their interests conflict","Planned requirements gathering: interview questions with follow-ups, a 2-hour stakeholder workshop (agenda, notes, decisions, action items), an observation plan and an 8-question customer survey","Prioritized requirements with MoSCoW and built a requirements traceability matrix (RTM) tracing 11 requirements to stakeholders, priority, use cases and status","Mapped the manual (as-is) rental process in BPMN, found 5 bottlenecks, and designed an automated (to-be) process","Modeled the system with 5 wireframes, an ERD of 7 entities and a use case diagram with 5 actors and 10 use cases","Wrote a systems analysis comparing 3 technology options, with a 7-item risk analysis"],
+r:"Launch with booking, payment, live availability, a digital waiver and a maintenance log; move the mobile app to phase 2 and review GPS after 6 months. Recommended a custom website on managed cloud services, launched in 3 phases after a 2-week trial at one station.",
+x:["assets/ebike-wireframes.jpg","Wireframes: 5 phone screens from finding a bike to the receipt"],
+l:[["GitHub","https://github.com/saherishwajiha/ebike-rental-business-analysis"],["Full project (PDF)","https://github.com/saherishwajiha/ebike-rental-business-analysis/blob/main/eBike_Rental_Final_Project.pdf"]]},
 {t:"Sales Performance Analysis",k:"Business requirements to Tableau dashboard",img:"assets/sales.jpg",cat:["ba","jira","tableau"],
 s:"Turned 5 business requirements into Jira user stories, built a Tableau KPI dashboard and ran 15 UAT test cases.",
 tags:["Business requirements","Jira","Kanban","UAT","Tableau","KPIs"],
@@ -361,9 +370,9 @@ l:[["Live site","https://saherishwajiha.github.io/ba-roadmap/"],["GitHub","https
 const F=[["all","All"],["ba","Business analysis"],["jira","Jira and Agile"],["tableau","Tableau"],["excel","Excel"],["python","Python"],["ai","AI and prompting"]];
 const W=[
 {t:"Understand",s:"Problem, stakeholders and success measures",what:"I start by defining the business problem, who the stakeholders are and how we'll know the solution worked.",
-ex:[["Sales Performance Analysis","Business problem: sales managers need to compare this year's results with last year's.","Success measure I wrote: the sales manager can identify the top 5 and bottom 5 subcategories by sales and profit within 1 minute."],["Hospital EMR Rollout","I analyzed 10 stakeholder groups by interest and influence, and wrote interview questions to gather their needs.",""]]},
+ex:[["Sales Performance Analysis","Business problem: sales managers need to compare this year's results with last year's.","Success measure I wrote: the sales manager can identify the top 5 and bottom 5 subcategories by sales and profit within 1 minute."],["Hospital EMR Rollout","I analyzed 10 stakeholder groups by interest and influence, and wrote interview questions to gather their needs.",""],["eBike Rental Startup","I found where 7 stakeholder groups conflict (for example, customers want a small deposit, owners need it to cover damage) and planned a workshop, survey and observation to gather requirements.",""]]},
 {t:"Requirements",s:"Business requirements and BRDs",what:"I write clear business requirements, each with a reason, and prioritize them.",
-ex:[["Sales Performance Analysis","My KPI Overview requirement:","The dashboard must display total sales, total profit and total quantity sold for the current and previous years so that stakeholders can evaluate year-over-year business performance."],["Hospital EMR Rollout","My BRD had 5 business objectives, 13 functional and 8 non-functional requirements, prioritized with weighted scoring and MoSCoW.",""]]},
+ex:[["Sales Performance Analysis","My KPI Overview requirement:","The dashboard must display total sales, total profit and total quantity sold for the current and previous years so that stakeholders can evaluate year-over-year business performance."],["Hospital EMR Rollout","My BRD had 5 business objectives, 13 functional and 8 non-functional requirements, prioritized with weighted scoring and MoSCoW.",""],["eBike Rental Startup","My RTM traced 11 requirements to stakeholders, priority, use cases and status. Example row:","R08 Digital maintenance log for each bike | Maintenance | Must | UC8 | Approved | A bike marked \"in repair\" cannot be booked."]]},
 {t:"User stories",s:"Jira, Agile and Kanban",what:"I turn requirements into user stories with testable acceptance criteria and track them on a Jira Kanban board.",
 ex:[["Sales Performance Analysis","User story SALES-2 (epic SALES-1):","As a sales manager, I want to see total sales, profit and quantity for the current and previous years, so that I can tell whether the business is improving or declining."]],img:["assets/jira.jpg","My Jira Kanban board with all 5 stories in Done"]},
 {t:"Build and test",s:"Tableau, Excel, MySQL and UAT",what:"I build the reporting, then test it against the acceptance criteria through UAT before calling it done.",
@@ -371,10 +380,10 @@ ex:[["Sales Performance Analysis","UAT-15 failed on the first run:","The KPI tot
 {t:"Recommend",s:"Findings stakeholders can act on",what:"I finish with findings backed by numbers and one clear action each.",
 ex:[["Sales Performance Analysis","Finding:","In 2023, sales grew 20.36% but profit grew only 14.24%. Recommendation: review the discounts given in 2023 to see if they are cutting into profit."],["TikTok Shop Profitability","Finding:","Shipping took 31% of net sales. Recommendation: test bundles to raise order size and spread shipping cost."]]}];
 const S=[
-["Business analysis",[["Business requirements","5 requirements for the Sales dashboard; 13 functional and 8 non-functional for the EMR rollout"],["BRDs","Full business requirements document for the hospital EMR project"],["Stakeholder analysis","10 stakeholder groups mapped by interest and influence"],["Process mapping","As-Is and To-Be swimlane diagrams for the EMR rollout"],["Gap analysis","10 process areas, current state to future state"],["Prioritization","Weighted scoring (impact, cost, feasibility) with MoSCoW"],["KPIs and reporting","KPI cards with year-over-year change in Tableau; 6-KPI dashboard for the EMR project"],["UAT","15 test cases written and run, 5 defects logged, fixed and retested"]]],
+["Business analysis",[["Business requirements","5 requirements for the Sales dashboard; 13 functional and 8 non-functional for the EMR rollout"],["BRDs","Full business requirements document for the hospital EMR project"],["Stakeholder analysis","10 stakeholder groups mapped by interest and influence"],["BPMN process mapping","As-is and to-be BPMN maps for the eBike rental process (5 bottlenecks removed); swimlane diagrams for the EMR rollout"],["Requirements traceability (RTM)","11 requirements traced to stakeholders, priority, use cases and status in the eBike project"],["Use cases and ERD","Use case diagram (5 actors, 10 use cases) and a 7-entity ERD for the eBike rental system"],["Requirements elicitation","Interview questions, a stakeholder workshop, an observation plan and a customer survey"],["Wireframes","5 low-fidelity phone screens for the eBike booking journey"],["Gap analysis","10 process areas, current state to future state"],["Prioritization","Weighted scoring (impact, cost, feasibility) with MoSCoW for the EMR rollout; MoSCoW for the eBike launch"],["Risk and systems analysis","3 technology options compared, 7-item risk analysis and a 3-phase launch plan"],["KPIs and reporting","KPI cards with year-over-year change in Tableau; 6-KPI dashboard for the EMR project"],["UAT","15 test cases written and run, 5 defects logged, fixed and retested"]]],
 ["Jira and Agile",[["Jira","Epic SALES-1 with 5 user stories, moved from To Do to Done"],["User stories and acceptance criteria","5 stories with 3 testable criteria each"],["Kanban","Tracked the Sales dashboard build on a Jira Kanban board"],["Agile and Scrum","Trained in sprints, backlogs, stand-ups, reviews and retrospectives"]]],
 ["Data and BI",[["Tableau","Calculated fields, LOD expressions, parameters and dashboard actions in my Sales dashboard"],["Excel","Pivot tables, slicers, SUBTOTAL, SUMPRODUCT and INDEX in my Car Sales dashboard"],["VLOOKUP and XLOOKUP","Lookups, INDEX-MATCH and conditional functions from my Excel training"],["MySQL","Joins, aggregates, GROUP BY and HAVING in my SQL practice repo"],["Data reconciliation","Matched TikTok Shop payouts to bank payments to the cent"],["Python (basic)","AI-assisted pandas and matplotlib in my TikTok analysis"]]],
-["AI and prompting",[["Prompting","Structured prompts to build my BA roadmap site and this portfolio"],["ChatGPT and Claude","AI-assisted analysis, coding and documentation, always reviewed"],["GitHub and GitHub Pages","7 public repos and 2 live sites"]]]];
+["AI and prompting",[["Prompting","Structured prompts to build my BA roadmap site and this portfolio"],["ChatGPT and Claude","AI-assisted analysis, coding and documentation, always reviewed"],["GitHub and GitHub Pages","10 public repos and 2 live sites"]]]];
 let cur="all";
 const card=(p,i)=>`<button class="card panel lift" data-i="${i}" aria-label="Open details for ${p.t}">
 <div class="thumb">${p.img?`<img src="${p.img}" alt="" loading="lazy">`:p.t}</div>
